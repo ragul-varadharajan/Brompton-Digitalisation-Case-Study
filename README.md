@@ -13,9 +13,9 @@ Factory data on downtime, productivity and digital confidence, analysed in Excel
 Compared connected and traditional production areas using averages, distributions and trendlines.
 
 **Findings:**
-Connected areas had 32% lower mean downtime.
-Their average productivity score was about 13% higher.
-Downtime explained under 10% of productivity variation, so other factors matter.
+1- Connected areas had 32% lower mean downtime.
+2- Their average productivity score was about 13% higher.
+3- Downtime explained under 10% of productivity variation, so other factors matter.
 Recommendation
 
 A phased hybrid approach: digitalise Assembly and Paint Plant first, keep retrofitting CNC Machining, and review results before each new phase.
